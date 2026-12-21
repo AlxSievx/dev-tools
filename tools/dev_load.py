@@ -1,7 +1,7 @@
 """(Re)load DevToolsBridge from this repo inside a running Fusion — development only.
 
 Runs inside Fusion through the old bridge:
-    python -I C:\Crawler\Hardware\pv_robot_v1_0\snippets\run_script.py tools\dev_load.py
+    python -I C:\projects\crawler\Hardware\pv_robot_v1_0\snippets\run_script.py tools\dev_load.py
 Stops a dev-loaded instance, drops its modules and `dt`, loads the add-in
 fresh and starts it. `tools/dev_stop.py` only stops it.
 """
